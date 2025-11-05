@@ -1,0 +1,38 @@
+{
+  "name": "create-dml-vitewind",
+  "version": "1.0.1",
+  "description": "⚡ Instantly scaffold a modern React + Vite + TailwindCSS project with zero config — powered by DML.DEV.",
+  "main": "bin/index.js",
+  "bin": {
+    "create-dml-vitewind": "./bin/index.js"
+  },
+  "type": "module",
+  "keywords": [
+    "vite",
+    "react",
+    "tailwindcss",
+    "cli",
+    "create",
+    "scaffold",
+    "frontend",
+    "starter",
+    "boilerplate",
+    "dml",
+    "vitewind"
+  ],
+  "author": {
+    "name": "Adegboyega Adedamola Isreal",
+    "email": "ayomikunadegboyega@gmail.com",
+    "url": "https://adedamola-isreal-portfolio.netlify.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DML-DEV/create-dml-vitewind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DML-DEV/create-dml-vitewind/issues"
+  },
+  "homepage": "https://npmjs.com/package/create-dml-vitewind",
+  "license": "MIT",
+  "dependencies": {}
+}
